@@ -1,5 +1,8 @@
 # Introduction to NVIDIA MONAI Cloud APIs
 
+> [!WARNING]
+> **Deprecated:** This repository is no longer maintained and is being archived. Its contents, including documentation, examples, and early-access information, are retained for historical reference only and may be outdated.
+
 The NVIDIA MONAI Cloud APIs offer a comprehensive suite of tools designed to enhance workflows in medical imaging through interactive annotation, training, and inference. Here's an overview of their key features and how to get started:
 
 ## What are NVIDIA MONAI Cloud APIs?
